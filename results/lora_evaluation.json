@@ -1,0 +1,35 @@
+{
+  "lora_bleu": 43.16551846474139,
+  "lora_chrf": 68.88165321348691,
+  "baseline_bleu": 39.65130352647274,
+  "baseline_chrf": 67.57864694765128,
+  "bleu_improvement": 3.514214938268651,
+  "chrf_improvement": 1.3030062658356343,
+  "sample_predictions": [
+    [
+      "That might not be as hard as you think it's going to be.",
+      "Bu olacağını düşündüğün kadar zor olmayabilir.",
+      "Düşündüğün kadar zor olmayabilir."
+    ],
+    [
+      "Tom made this for Mary.",
+      "Tom bunu Mary için yaptı.",
+      "Tom bunu Mary için yaptı."
+    ],
+    [
+      "They had nothing to eat.",
+      "Yiyecek bir şeyleri yoktu.",
+      "Yiyecek bir şeyleri yoktu."
+    ],
+    [
+      "Tom was the first one to get here today.",
+      "Tom bugün buraya gelen ilk kişiydi.",
+      "Bugün buraya ilk gelen Tom'du."
+    ],
+    [
+      "Tom stirred the spaghetti sauce while his mother set the table.",
+      "Annesi masayı hazırlarken Tom spagetti sosunu karıştırdı.",
+      "Annesi masayı kurarken Tom spagetti sosunu karıştırdı."
+    ]
+  ]
+}

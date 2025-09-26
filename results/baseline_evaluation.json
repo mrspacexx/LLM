@@ -1,0 +1,35 @@
+{
+  "model_name": "Helsinki-NLP/opus-tatoeba-en-tr",
+  "dataset_size": 500,
+  "bleu_score": 39.65130352647274,
+  "chrf_score": 67.57864694765128,
+  "bleu_std": 32.961368347749286,
+  "chrf_std": 24.433162349332576,
+  "sample_predictions": [
+    [
+      "Special events require additional fees.",
+      "Özel etkinlikler ek ücret gerektirir.",
+      "Özel etkinlikler ek ücret gerektirir."
+    ],
+    [
+      "Tom will probably go to Boston next weekend.",
+      "Tom muhtemelen önümüzdeki hafta sonu Boston'a gidecek.",
+      "Tom haftaya muhtemelen Boston'a gidecek."
+    ],
+    [
+      "Would you like to go camping with us next weekend?",
+      "Bir sonraki hafta sonu bizimle kamp gitmek ister misiniz?",
+      "Haftaya bizimle kampa gelmek ister misin?"
+    ],
+    [
+      "Tom wasn't born in Boston.",
+      "Tom, Boston'da doğmadı.",
+      "Tom Boston'da doğmadı."
+    ],
+    [
+      "She was noted for her good looks at school.",
+      "O okulda güzel görünüşüyle tanınırdı.",
+      "Okulda iyi göründüğü için not almış."
+    ]
+  ]
+}

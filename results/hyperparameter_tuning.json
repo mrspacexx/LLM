@@ -1,0 +1,77 @@
+[
+  {
+    "config_id": 1,
+    "config": {
+      "learning_rate": 5e-05,
+      "lora_r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.1,
+      "batch_size": 8,
+      "epochs": 2.0,
+      "max_steps": 500,
+      "gradient_accumulation": 1
+    },
+    "bleu_score": 35.930411196308434,
+    "model_path": "models/tuning_r16_a32_lr5e-05"
+  },
+  {
+    "config_id": 2,
+    "config": {
+      "learning_rate": 8e-05,
+      "lora_r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.1,
+      "batch_size": 8,
+      "epochs": 2.0,
+      "max_steps": 500,
+      "gradient_accumulation": 1
+    },
+    "bleu_score": 35.930411196308434,
+    "model_path": "models/tuning_r16_a32_lr8e-05"
+  },
+  {
+    "config_id": 3,
+    "config": {
+      "learning_rate": 5e-05,
+      "lora_r": 32,
+      "lora_alpha": 64,
+      "lora_dropout": 0.1,
+      "batch_size": 8,
+      "epochs": 2.0,
+      "max_steps": 500,
+      "gradient_accumulation": 1
+    },
+    "bleu_score": 35.930411196308434,
+    "model_path": "models/tuning_r32_a64_lr5e-05"
+  },
+  {
+    "config_id": 4,
+    "config": {
+      "learning_rate": 5e-05,
+      "lora_r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.05,
+      "batch_size": 8,
+      "epochs": 2.0,
+      "max_steps": 500,
+      "gradient_accumulation": 1
+    },
+    "bleu_score": 35.930411196308434,
+    "model_path": "models/tuning_r16_a32_lr5e-05"
+  },
+  {
+    "config_id": 5,
+    "config": {
+      "learning_rate": 5e-05,
+      "lora_r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.1,
+      "batch_size": 8,
+      "epochs": 2.0,
+      "max_steps": 800,
+      "gradient_accumulation": 1
+    },
+    "bleu_score": 35.930411196308434,
+    "model_path": "models/tuning_r16_a32_lr5e-05"
+  }
+]

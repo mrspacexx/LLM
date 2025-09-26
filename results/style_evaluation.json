@@ -1,0 +1,106 @@
+{
+  "style_control_results": [
+    {
+      "original": "Hello, how are you today?",
+      "style_tag": "<formal>",
+      "input": "<formal> Hello, how are you today?",
+      "translation": "<formal> Merhaba, bugün nasılsın?"
+    },
+    {
+      "original": "Hello, how are you today?",
+      "style_tag": "<casual>",
+      "input": "<casual> Hello, how are you today?",
+      "translation": "<casual> Merhaba, bugün nasılsın?"
+    },
+    {
+      "original": "Hello, how are you today?",
+      "style_tag": "<neutral>",
+      "input": "<neutral> Hello, how are you today?",
+      "translation": "<neutral> Merhaba, bugün nasılsın?"
+    },
+    {
+      "original": "Thank you for your help.",
+      "style_tag": "<formal>",
+      "input": "<formal> Thank you for your help.",
+      "translation": "<formal> Yardımın için teşekkürler."
+    },
+    {
+      "original": "Thank you for your help.",
+      "style_tag": "<casual>",
+      "input": "<casual> Thank you for your help.",
+      "translation": "<casual> Yardımın için teşekkürler."
+    },
+    {
+      "original": "Thank you for your help.",
+      "style_tag": "<neutral>",
+      "input": "<neutral> Thank you for your help.",
+      "translation": "<neutral> Yardımın için teşekkürler."
+    },
+    {
+      "original": "I need to discuss this project with you.",
+      "style_tag": "<formal>",
+      "input": "<formal> I need to discuss this project with you.",
+      "translation": "<formal> Bu projeyi seninle konuşmam gerek."
+    },
+    {
+      "original": "I need to discuss this project with you.",
+      "style_tag": "<casual>",
+      "input": "<casual> I need to discuss this project with you.",
+      "translation": "<casual> Bu projeyi seninle konuşmam gerek."
+    },
+    {
+      "original": "I need to discuss this project with you.",
+      "style_tag": "<neutral>",
+      "input": "<neutral> I need to discuss this project with you.",
+      "translation": "<neutral> Bu projeyi seninle konuşmam gerek."
+    },
+    {
+      "original": "Can you please send me the report?",
+      "style_tag": "<formal>",
+      "input": "<formal> Can you please send me the report?",
+      "translation": "<formal> Lütfen raporu bana gönderir misin?"
+    },
+    {
+      "original": "Can you please send me the report?",
+      "style_tag": "<casual>",
+      "input": "<casual> Can you please send me the report?",
+      "translation": "<casual> Lütfen raporu bana gönderir misin?"
+    },
+    {
+      "original": "Can you please send me the report?",
+      "style_tag": "<neutral>",
+      "input": "<neutral> Can you please send me the report?",
+      "translation": "<neutral> Lütfen raporu bana gönderir misin?"
+    },
+    {
+      "original": "We should meet tomorrow for the presentation.",
+      "style_tag": "<formal>",
+      "input": "<formal> We should meet tomorrow for the presentation.",
+      "translation": "<formal> Yarın sunum için buluşmalıyız."
+    },
+    {
+      "original": "We should meet tomorrow for the presentation.",
+      "style_tag": "<casual>",
+      "input": "<casual> We should meet tomorrow for the presentation.",
+      "translation": "<casual> Yarın sunum için buluşmalıyız."
+    },
+    {
+      "original": "We should meet tomorrow for the presentation.",
+      "style_tag": "<neutral>",
+      "input": "<neutral> We should meet tomorrow for the presentation.",
+      "translation": "<neutral> Yarın sunum için buluşmalıyız."
+    }
+  ],
+  "performance_metrics": {
+    "bleu_score": 46.713797772820016,
+    "chrf_score": 73.8213452911784
+  },
+  "test_sentences": [
+    "Hello, how are you today?",
+    "Thank you for your help.",
+    "I need to discuss this project with you.",
+    "Can you please send me the report?",
+    "We should meet tomorrow for the presentation."
+  ],
+  "glossary_terms_tested": 168
+}

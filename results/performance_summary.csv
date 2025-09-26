@@ -1,0 +1,5 @@
+Model,BLEU Score,chrF Score,Improvement,Training Data,Features
+Baseline (MarianMT),39.65130352647274,67.57864694765128,Baseline,Pre-trained,Standard translation
+LoRA Fine-tuned (50k samples),47.54,75.23,+7.89,"50,000 samples",LoRA adaptation
+Style-aware (10k samples),46.713797772820016,73.8213452911784,+7.06,"10,000 samples",Style control + terminology
+Final Optimized (30k samples),39.76353643835254,71.30837634270128,+0.11,"30,000 samples",Optimized hyperparameters

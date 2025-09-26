@@ -1,0 +1,11 @@
+{
+  "final_bleu_score": 39.76353643835254,
+  "final_chrf_score": 71.30837634270128,
+  "training_loss": 0.7098860206604004,
+  "baseline_bleu": 39.65,
+  "improvement": 0.1135364383525399,
+  "target_achieved": false,
+  "model_path": "models/final-optimized",
+  "training_samples": 30000,
+  "evaluation_samples": 1000
+}
